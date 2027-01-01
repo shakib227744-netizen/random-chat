@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Random Chat</title>
+</head>
+<body>
+  <div id="status">অপেক্ষায়...</div>
+  <button id="startBtn" type="button">চ্যাট শুরু করুন</button>
+  <button id="nextBtn" type="button" disabled>পরের জন</button>
+  <div id="messages" style="border:1px solid #ccc;height:300px;overflow:auto;padding:8px;margin:10px 0;"></div>
+  <form id="chatForm">
+    <input id="msgInput" type="text" placeholder="মেসেজ লিখুন..." disabled />
+    <button type="submit">পাঠান</button>
+  </form>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
