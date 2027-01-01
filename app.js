@@ -4,11 +4,14 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-database.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  databaseURL: "https://YOUR_PROJECT-default-rtdb.firebaseio.com",
-  projectId: "YOUR_PROJECT_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyA9dLARxdZRv4A7ikc5F1vrwQ0JbLNfJqY",
+  authDomain: "random-chat-a25fa.firebaseapp.com",
+  databaseURL: "https://random-chat-a25fa-default-rtdb.firebaseio.com",
+  projectId: "random-chat-a25fa",
+  storageBucket: "random-chat-a25fa.firebasestorage.app",
+  messagingSenderId: "824157426897",
+  appId: "1:824157426897:web:832be7b90f8b9f1d10a1f0",
+  measurementId: "G-6X7CYDHS4C"
 };
 
 const app = initializeApp(firebaseConfig);
